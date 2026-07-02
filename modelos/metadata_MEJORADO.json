@@ -1,0 +1,45 @@
+{
+  "modelo_seleccionado": "SMOTE + Threshold 0.64",
+  "threshold_final": 0.6399999999999999,
+  "metricas_finales": {
+    "accuracy": 0.6866197183098591,
+    "balanced_accuracy": 0.7035511363636364,
+    "precision": 0.896969696969697,
+    "recall": 0.6727272727272727,
+    "f1_score": 0.7688311688311689,
+    "auc_roc": 0.7694335937500001
+  },
+  "comparacion_completa": {
+    "accuracy": {
+      "Modelo Base": 0.8028169014084507,
+      "SMOTE": 0.7940140845070423,
+      "SMOTE + Threshold 0.64": 0.6866197183098591
+    },
+    "balanced_accuracy": {
+      "Modelo Base": 0.5791193181818182,
+      "SMOTE": 0.6620738636363637,
+      "SMOTE + Threshold 0.64": 0.7035511363636364
+    },
+    "precision": {
+      "Modelo Base": 0.8037037037037037,
+      "SMOTE": 0.8428874734607219,
+      "SMOTE + Threshold 0.64": 0.896969696969697
+    },
+    "recall": {
+      "Modelo Base": 0.9863636363636363,
+      "SMOTE": 0.9022727272727272,
+      "SMOTE + Threshold 0.64": 0.6727272727272727
+    },
+    "f1_score": {
+      "Modelo Base": 0.8857142857142857,
+      "SMOTE": 0.8715697036223929,
+      "SMOTE + Threshold 0.64": 0.7688311688311689
+    },
+    "auc_roc": {
+      "Modelo Base": 0.7871448863636363,
+      "SMOTE": 0.7694335937500001,
+      "SMOTE + Threshold 0.64": 0.7694335937500001
+    }
+  },
+  "justificacion": "Se seleccion\u00f3 SMOTE + Threshold 0.64 porque tiene el mayor balanced_accuracy (0.7036)"
+}
